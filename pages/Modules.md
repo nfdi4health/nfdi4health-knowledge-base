@@ -176,6 +176,7 @@ The following resources complement NFDI4Health learning materials. They are main
 | [Galaxy Training Network](https://training.galaxyproject.org/) | Practical tutorials and learning pathways for data analysis with Galaxy. | Learners seeking hands-on analysis exercises |
 | [Train-the-Trainer Concept on Research Data Management](https://doi.org/10.5281/zenodo.13927614) | Guidance and teaching approaches for developing RDM training. | Trainers and module authors |
 | [FAIR-by-Design Methodology for learning materials](https://doi.org/10.5281/zenodo.14711525) | Guidance on designing reusable and maintainable learning materials. | Authors preparing or adapting training content |
+| [DataSHIELD]({{ '/assets/pdf/opal-datashield/datashield_resources.pdf' | relative_url }}) | General resources for DataSHIELD | Researchers and DHOs seeking introductory and guiding material |
 
 ## References
 

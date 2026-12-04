@@ -153,6 +153,8 @@ Browse existing workshop materials, handbooks, presentations and videos. Each en
 | NFDI4Health Online Training Workshop on Research Data Management in (Bio-)Medicine | Workshop slides | RDM and NFDI4Health services, including study registration | [View materials](https://doi.org/10.4126/FRL01-006452640) |
 | NFDI4Health training handbook (2023) | PDF | Training concepts for RDM and data science in health research; for trainers and programme developers | [Read handbook](https://doi.org/10.4126/FRL01-006441348) |
 | Open Friday Lecture and Meet-the-Data | Video collections | Expert talks on health data topics and developments | [Browse videos via NFDI4Health](https://www.nfdi4health.de/en/service/fair-training/nfdi4health-training-resources.html) |
+| DataSHIELD General Resources| PDF | A list of resources for DataSHIELD; for Researchers and DHOs seeking introductory and guiding material | [View materials]({{ '/assets/pdf/opal-datashield/datashield_resources.pdf' | relative_url }}) |
+| DataSHIELD for Researchers| PDF | A guide for Researchers and analysts on accessing and using DataSHIELD | [View materials]({{ '/assets/pdf/opal-datashield/user-guide-analysts.pdf' | relative_url }}) |
 | Introduction to NFDI4Health; research data types; What is Research Data Management? (September 2026) | PowerPoint (PPTX) | Introductory slides for biomedical researchers | Public link forthcoming |
 | Biomedical research data lifecycle (September 2026) | PowerPoint (PPTX) | Activities across planning, collection, processing, analysis, preservation, sharing and reuse | Public link forthcoming |
 | FAIR principles, NFDI4Health services and training summary (September 2026) | PowerPoint (PPTX) | FAIR concepts and supporting services | Public link forthcoming |

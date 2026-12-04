@@ -84,8 +84,8 @@ Health data from clinical, epidemiological, and public health studies are highly
 <div class="module-card">
 <h3>DataSHIELD</h3>
 <p>Supports privacy-preserving distributed data analysis.</p>
-<p><strong>Owner:</strong> To be assigned</p>
-<p><em>Content in preparation</em></p>
+<p><strong>Owner:</strong> Molecular Epidemiology Research Group (Max Delbrück Center)</p>
+<p><a href="{{ '/services/opal-datashield' | relative_url }}">Service page</a></p>
 </div>
 
 <div class="module-card">

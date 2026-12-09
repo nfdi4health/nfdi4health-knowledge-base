@@ -10,9 +10,9 @@ permalink: /services/opal-datashield
 ---
 
 ## What is this service?
-NFDI4Health provides technical guidance, documentation, and user support for the installation, configuration, and use of Opal/DataSHIELD to facilitate federated analysis of sensitive health data.
+NFDI4Health provides technical guidance, documentation, and user support for the installation, configuration, and use of Opal/DataSHIELD to facilitate federated analysis of sensitive health data [1].
 
-DataSHIELD is an open-source framework that enables researchers to analyse individual-level data across multiple data sources without transferring or pooling the underlying datasets. Data remain under the control of the respective Data Holding Organisations (DHOs), while researchers can remotely perform statistical analyses and retrieve non-disclosive results.
+DataSHIELD is an open-source framework that enables researchers to analyse individual-level data across multiple data sources without transferring or pooling the underlying datasets. Data remain under the control of the respective Data Holding Organisations (DHOs), while researchers can remotely perform statistical analyses and retrieve non-disclosive results [2, 3].
 
 The service supports both Data Holding Organisations in setting up and configuring their local Opal/DataSHIELD servers and researchers in conducting federated statistical analyses.
 
@@ -72,13 +72,25 @@ Official information:
 - [NFDI4Health DataSHIELD](https://www.nfdi4health.de/en/service/datashield.html)
 
 ## References and attribution
-Contributed in the creation of the manuals and documentation:
+
+### References
+
+1. Pigeot I, Peters M, Darms J, et al. Advancing FAIR sharing for epidemiological, clinical and public health study data: the German National Research Data Infrastructure (NFDI4Health). Eur J Epidemiol. 2026. [doi:10.1007/s10654-026-01448-5](https://doi.org/10.1007/s10654-026-01448-5)
+
+2. Pinart M, Dotsch A, Schlicht K, et al. Gut Microbiome Composition in Obese and Non-Obese Persons: A Systematic Review and Meta-Analysis. Nutrients. 2021;14(1). [doi:10.3390/nu14010012](https://doi.org/10.3390/nu14010012)
+
+3. Schwedhelm C, Pinart M, Forslund-Startceva SK, et al. Associations of Adiposity With Gut Microbiota Composition Among Adults-Results From a Federated Analysis of Individual Participant Data From Eight European Observational Studies. Obes Rev. 2026:e70106. [doi:10.1111/obr.70106](https://doi.org/10.1111/obr.70106)
+
+### Contributors
+
+The following individuals contributed to the development of the manuals and documentation:
 
 - Konstantinos Tzanakis
 - Sofia Maria Siampani
 - Carolina Schwedhelm
 - Katharina Nimptsch
 - Tobias Pischon
+
 
 ## Stewardship and update notes
 - **Content steward:** Konstantinos Tzanakis (Max Delbrück Center).
